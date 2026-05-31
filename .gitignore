@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables (keep secrets out of git)
+backend/.env
+
+# Database (auto-seeded on first run)
+backend/analytics.db
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# Logs
+*.log
+backend/backend.log
+
+# OS
+.DS_Store
+Thumbs.db
